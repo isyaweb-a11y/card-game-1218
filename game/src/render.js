@@ -27,8 +27,8 @@ export function layout(state) {
       card, x: handX(state.player.hand.length, PLAYER_CARD.w, playerGap) + i * (PLAYER_CARD.w + playerGap),
       y: 326, w: PLAYER_CARD.w, h: PLAYER_CARD.h, index: i,
     })),
-    foePlayed: { x: 452, y: 146, w: 104, h: 146 },
-    playerPlayed: { x: 724, y: 146, w: 104, h: 146 },
+    foePlayed: { x: 452, y: 142, w: 104, h: 146 },
+    playerPlayed: { x: 724, y: 142, w: 104, h: 146 },
     playButton: { x: 1052, y: 344, w: 204, h: 54 },
     passButton: { x: 1052, y: 408, w: 204, h: 44 },
   };
@@ -259,7 +259,7 @@ function playedSlot(ctx, state, who, rect, ui, time) {
     if (power.chain) parts.push(`+${power.chain} chain`);
     ctx.fillStyle = '#3a2c14';
     ctx.font = '800 14px Verdana, sans-serif';
-    ctx.fillText(`POWER ${power.total}  (${parts.join(' ')})`, rect.x + rect.w / 2, rect.y + rect.h + 14);
+    ctx.fillText(`POWER ${power.total}  (${parts.join(' ')})`, rect.x + rect.w / 2, rect.y + rect.h + 11);
   }
   void time;
 }
